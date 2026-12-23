@@ -4,6 +4,8 @@
 [![license](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![MCP](https://img.shields.io/badge/MCP-server-8A2BE2)](https://modelcontextprotocol.io)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-techreone-xknow-mcp-a1f5165e/badge.svg)](https://www.tensorblock.co/mcp/servers/github-techreone-xknow-mcp-a1f5165e)
+
 **[XKnow](https://xknow.org)** · **[MCP server page](https://xknow.org/mcp)** · **[Source](https://github.com/techreone/xknow-mcp)** · [npm](https://www.npmjs.com/package/xknow-mcp) · [MCP Registry](https://registry.modelcontextprotocol.io/servers/io.github.techreone/xknow-mcp)
 
 An MCP server for the **[XKnow Knowledge Base](https://xknow.org/mcp)** — a curated,
